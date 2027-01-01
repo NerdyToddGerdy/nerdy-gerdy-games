@@ -6,8 +6,10 @@
     --muted:   #9db3c0;
     --frog:    #86ad68;
     --ember:   #e08a33;
+    --gold:    #ecd06a;
     --frog-tint:  rgba(134, 173, 104, 0.18);
     --ember-tint: rgba(224, 138, 51, 0.18);
+    --gold-tint:  rgba(236, 208, 106, 0.16);
     --rule:    rgba(245, 239, 225, 0.16);
     --shadow:  #0a1920;
 }
@@ -149,6 +151,11 @@ section + section { margin-top: 64px; }
 .series-james .series-head { background: var(--ember-tint); border-bottom-color: var(--ember); }
 .series-james .series-head h2 { color: var(--ember); }
 
+/* Gold Rush: the same outline in gold */
+.series-gold { border-color: var(--gold); }
+.series-gold .series-head { background: var(--gold-tint); border-bottom-color: var(--gold); }
+.series-gold .series-head h2 { color: var(--gold); }
+
 .panel {
     display: grid;
     grid-template-columns: 224px 1fr;
@@ -179,7 +186,7 @@ section + section { margin-top: 64px; }
 
 /* ---------- more games: die-cut cards with the screenshot on top ---------- */
 
-.games { display: grid; gap: 24px; grid-template-columns: repeat(3, 1fr); }
+.games { display: grid; gap: 24px; grid-template-columns: repeat(2, 1fr); }
 
 .game {
     display: flex;
@@ -350,7 +357,7 @@ footer {
 footer a { color: var(--ember); font-weight: 600; text-decoration: none; }
 footer a:hover { text-decoration: underline; }
 
-/* Three cards across stop fitting; switch to the same thumb-left rows as the series. */
+/* Cards side by side stop fitting; switch to the same thumb-left rows as the series. */
 @media (max-width: 860px) {
     .games { grid-template-columns: 1fr; gap: 18px; }
     .game, .featured { display: grid; grid-template-columns: 224px 1fr; }
